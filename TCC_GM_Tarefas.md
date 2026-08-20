@@ -1,18 +1,19 @@
 # TCC_GM - Tarefas
 
 ## 1. Estrutura inicial
-- [ ] Baixar/abrir o modelo oficial da UFU
+- [x] Baixar/abrir o modelo oficial da UFU
 - [ ] Adaptar o modelo ao novo TCC
 - [ ] Definir título provisório
 - [ ] Definir objetivo geral
 - [ ] Definir objetivos específicos
 - [ ] Criar estrutura de capítulos/seções
 - [ ] Configurar Word ou LaTeX
-- [ ] Criar pasta principal do projeto
-- [ ] Criar pasta para referências
-- [ ] Criar pasta para imagens
-- [ ] Criar pasta para dados/medições
-- [ ] Criar pasta para versões do TCC
+- [x] Criar pasta principal do projeto
+- [x] Criar pasta para referências
+- [x] Criar pasta para imagens
+- [x] Criar pasta para dados/medições
+- [x] Criar pasta para versões do TCC
+- [x] Baixar o fritzing
 
 ## 2. Referências
 - [ ] Instalar/configurar Mendeley
