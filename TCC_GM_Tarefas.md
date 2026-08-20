@@ -16,15 +16,15 @@
 - [x] Baixar o fritzing
 
 ## 2. Referências
-- [ ] Instalar/configurar Mendeley
+- [x] Instalar/configurar Mendeley
 - [ ] Pesquisar artigos relacionados ao tema
 - [ ] Priorizar artigos recentes e relevantes
 - [ ] Importar referências para o Mendeley
 - [ ] Conferir se os metadados estão corretos
-- [ ] Testar exportação/citação como RIS
-- [ ] Integrar Mendeley ao Word
-- [ ] Fazer uma citação de teste
-- [ ] Gerar automaticamente a lista de referências
+- [x] Testar exportação/citação como RIS
+- [x] Integrar Mendeley ao Word
+- [x] Fazer uma citação de teste
+- [x] Gerar automaticamente a lista de referências
 
 ## 3. Documento
 - [ ] Escrever introdução
@@ -114,6 +114,6 @@
 - [ ] Manter uma versão original do documento
 - [ ] Fazer backup frequente
 - [ ] Não sobrescrever versões importantes
-- [ ] Registrar alterações relevantes
+- [x] Registrar alterações relevantes
 - [ ] Manter dados experimentais separados do documento
-- [ ] Manter referências organizadas no Mendeley
+- [x] Manter referências organizadas no Mendeley
