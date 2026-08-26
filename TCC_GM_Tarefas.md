@@ -2,12 +2,12 @@
 
 ## 1. Estrutura inicial
 - [x] Baixar/abrir o modelo oficial da UFU
-- [ ] Adaptar o modelo ao novo TCC
+- [x] Adaptar o modelo ao novo TCC
 - [ ] Definir título provisório
 - [ ] Definir objetivo geral
 - [ ] Definir objetivos específicos
-- [ ] Criar estrutura de capítulos/seções
-- [ ] Configurar Word ou LaTeX
+- [x] Criar estrutura de capítulos/seções
+- [x] Configurar Word ou LaTeX
 - [x] Criar pasta principal do projeto
 - [x] Criar pasta para referências
 - [x] Criar pasta para imagens
@@ -17,9 +17,9 @@
 
 ## 2. Referências
 - [x] Instalar/configurar Mendeley
-- [ ] Pesquisar artigos relacionados ao tema
-- [ ] Priorizar artigos recentes e relevantes
-- [ ] Importar referências para o Mendeley
+- [x] Pesquisar artigos relacionados ao tema
+- [x] Priorizar artigos recentes e relevantes
+- [x] Importar referências para o Mendeley
 - [ ] Conferir se os metadados estão corretos
 - [x] Testar exportação/citação como RIS
 - [x] Integrar Mendeley ao Word
